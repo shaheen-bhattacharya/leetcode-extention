@@ -1,0 +1,1 @@
+console.log("Leetcode Auto Github Extention Loaded");
